@@ -1,0 +1,14 @@
+#!/usr/bin/env zsh
+
+clear
+
+echo "═══════════════════════════════════════════════"
+echo "               Pristine Mac"
+echo " Interactive macOS Storage Auditor"
+echo "═══════════════════════════════════════════════"
+echo
+
+echo "Version $(cat "$(dirname "$0")/../VERSION")"
+
+echo
+echo "Coming soon..."
